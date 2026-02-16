@@ -1,2 +1,3 @@
 # puasa-website
 websitesaya
+!DOCTYPE
